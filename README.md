@@ -12,7 +12,7 @@ An industrial-grade hardware diagnostic firmware suite running natively on an ES
   - **Gatekeeper Execution Verification:** Implemented an array-based validation sweep that explicitly logs channel security states to the Serial interface at 115200 baud before transitioning a dedicated physical Status indicator LED `HIGH`.
 
 ---
-*Milestone 2 - Industrial Signal Conditioning & 64x ADC Oversampling Filter Loops.*
+###  Milestone 2 - Industrial Signal Conditioning & 64x ADC Oversampling Filter Loops.*
 Implemented a Finite State Machine (FSM) architecture to handle low-current protection sweeps and real-time noise filtering.
 
 ###  Required Hardware Reference Layout
